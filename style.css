@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; font-family: 'Montserrat', sans-serif; color: #242a2c; line-height: 1.7; }
+.navbar { background: rgba(15, 20, 22, .96); padding: 14px 0; }
+.navbar-brand { letter-spacing: 1.5px; font-size: 1.25rem; }
+.brand-mark { display: inline-flex; align-items: center; justify-content: center; background: #c4f000; color: #171b1d; width: 34px; height: 34px; border-radius: 8px; margin-right: 7px; font-weight: 800; }
+.nav-link { color: #eee !important; font-size: .9rem; margin-left: 12px; }
+.nav-link:hover { color: #c4f000 !important; }
+.hero-img { height: min(100vh, 760px); min-height: 520px; object-fit: cover; filter: brightness(.48); }
+.carousel-caption { top: 50%; bottom: auto; transform: translateY(-45%); text-align: left; left: 12%; right: 12%; max-width: 720px; }
+.carousel-caption h1, .carousel-caption h2 { font-size: clamp(2.5rem, 6vw, 5.2rem); line-height: 1.1; font-weight: 800; margin: 8px 0 18px; }
+.carousel-caption h1 span, .carousel-caption h2 span, .section-title span { color: #b7e600; }
+.carousel-caption p { font-size: 1.05rem; }
+.eyebrow { color: #8cae00; text-transform: uppercase; letter-spacing: 3px; font-weight: 700; font-size: .75rem; }
+.btn-lime { background: #c4f000; border: 0; color: #171b1d; font-weight: 700; padding: 12px 24px; border-radius: 30px; }
+.btn-lime:hover { background: #a9d000; color: #171b1d; }
+.section-pad { padding: 95px 0; }
+.section-title { font-weight: 800; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.2; margin-bottom: 22px; }
+.section-title span { color: #8cae00; }
+.section-photo { width: 100%; max-height: 480px; object-fit: cover; }
+.stat { font-weight: 800; color: #8cae00; font-size: 1.8rem; }
+.small-muted { color: #707779; font-size: .85rem; }
+.dark-section { background: #171d20; color: #f5f5f5; }
+.section-heading { max-width: 760px; margin: 0 auto; }
+.section-heading > p:last-child { color: #aeb6b8; }
+.service-box { border: 1px solid #394145; border-radius: 16px; padding: 28px 22px; height: 100%; transition: transform .2s, border-color .2s; }
+.service-box:hover { transform: translateY(-6px); border-color: #c4f000; }
+.service-box h3 { font-size: 1.15rem; font-weight: 700; margin: 18px 0 12px; }
+.service-box p { color: #b9c0c2; font-size: .9rem; }
+.service-icon { color: #c4f000; font-size: 2rem; font-weight: 800; }
+.plan-card { border: 0; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 35px rgba(0,0,0,.08); }
+.plan-card .card-img-top { height: 205px; object-fit: cover; }
+.plan-card .card-body { padding: 24px; display: flex; flex-direction: column; }
+.plan-card h3 { font-weight: 700; font-size: 1.2rem; }
+.plan-card .card-text { color: #687174; font-size: .9rem; flex-grow: 1; }
+.price { font-size: 1.45rem; font-weight: 800; color: #7e9c00; }
+.price small { font-size: .8rem; font-weight: 500; color: #6b7476; }
+.nutrition-section { background: #f3f5ef; }
+.nutrition-img { height: 280px; width: 100%; object-fit: cover; }
+.nutrition-img-small { height: 280px; }
+.nutrition-wide { height: 210px; width: 100%; object-fit: cover; }
+.footer-section { background: #111719; color: #dce1e2; padding: 65px 0 25px; }
+.footer-title { color: #c4f000; font-size: 1.1rem; font-weight: 700; margin-bottom: 20px; }
+.footer-text { color: #aab3b5; max-width: 340px; }
+.footer-section p { font-size: .9rem; }
+.social-links { display: flex; flex-direction: column; gap: 8px; }
+.social-links a { color: #e8eeee; text-decoration: none; }
+.social-links a:hover { color: #c4f000; }
+.footer-section hr { border-color: #485053; margin: 35px 0 20px; }
+.copyright { text-align: center; color: #8d999c; font-size: .8rem !important; }
+@media (max-width: 767px) {
+  .hero-img { min-height: 560px; height: 75vh; }
+  .carousel-caption { left: 8%; right: 8%; }
+  .carousel-caption h1, .carousel-caption h2 { font-size: clamp(2.25rem, 10vw, 3.4rem); }
+  .carousel-caption p { font-size: .9rem; }
+  .section-pad { padding: 65px 0; }
+  .nutrition-img, .nutrition-img-small { height: 200px; }
+  .nutrition-wide { height: 160px; }
+  .nav-link { margin-left: 0; padding: 8px 0; }
+}
